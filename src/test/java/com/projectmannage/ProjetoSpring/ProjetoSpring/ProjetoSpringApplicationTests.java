@@ -1,4 +1,4 @@
-package com.projectmannage.ProjetoSpring;
+package com.projectmannage.ProjetoSpring.ProjetoSpring;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

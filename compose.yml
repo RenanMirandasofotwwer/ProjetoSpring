@@ -1,0 +1,17 @@
+services:
+  db:
+    image: mysql:8
+    container_name: mysql_container
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: password
+      MYSQL_DATABASE: gestaopedidos
+      MYSQL_USER: usuario
+      MYSQL_PASSWORD: senha_usuario
+    ports:
+      - "3306:3306"
+    volumes:
+      - db-compose:/var/lib/mysql
+volumes:
+  db-compose:
+    name: db-compose
